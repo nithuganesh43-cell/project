@@ -1,1 +1,2 @@
 "# project" 
+This project is a python based management system developed using Tkinter and SQLite3.The main purpose of this project is to provide a simple graphical application for managing business records such as sales,purchases,stock and reports.Overall the project helps to reduce manual record keeping,organize business information,and provide easy access to sales,purchase,stock and report details through a user friendly interface
